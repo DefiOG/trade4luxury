@@ -1,195 +1,196 @@
 {
- "asOf": "2026-11-17",
+ "asOf": "2026-11-24",
  "rows": [
   {
    "sym": "ES",
    "name": "S&P 500",
-   "net": -93966,
-   "chg": 44668,
-   "pctOI": -4.5,
-   "pct": 50,
+   "net": -52246,
+   "chg": 41720,
+   "pctOI": -2.4,
+   "pct": 72,
    "flag": "",
    "note": "",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "NQ",
    "name": "Nasdaq-100",
-   "net": 4305,
-   "chg": -24826,
-   "pctOI": 1.5,
-   "pct": 20,
+   "net": 14429,
+   "chg": 10124,
+   "pctOI": 4.6,
+   "pct": 37,
    "flag": "",
    "note": "",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "RTY",
    "name": "Russell 2000",
-   "net": -15704,
-   "chg": -9949,
-   "pctOI": -3.4,
-   "pct": 63,
+   "net": 3045,
+   "chg": 18749,
+   "pctOI": 0.7,
+   "pct": 89,
    "flag": "",
    "note": "",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "ZT",
    "name": "2-yr Note",
-   "net": -983619,
-   "chg": 129126,
-   "pctOI": -22,
-   "pct": 94,
+   "net": -947772,
+   "chg": 35847,
+   "pctOI": -22.7,
+   "pct": 92,
    "flag": "",
    "note": "least short in 3 yrs",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "ZN",
    "name": "10-yr Note",
-   "net": -1048899,
-   "chg": -64983,
-   "pctOI": -16.8,
-   "pct": 28,
+   "net": -1096582,
+   "chg": -47683,
+   "pctOI": -16.6,
+   "pct": 32,
    "flag": "",
    "note": "",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "ZB",
    "name": "30-yr Bond",
-   "net": -3347,
-   "chg": 5922,
-   "pctOI": -0.2,
-   "pct": 89,
-   "flag": "",
+   "net": 35485,
+   "chg": 38832,
+   "pctOI": 1.8,
+   "pct": 97,
+   "flag": "crowded long",
    "note": "",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "GC",
    "name": "Gold",
-   "net": 166132,
-   "chg": -23975,
-   "pctOI": 40.7,
-   "pct": 23,
+   "net": 157349,
+   "chg": -8783,
+   "pctOI": 42.1,
+   "pct": 28,
    "flag": "",
    "note": "",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "SI",
    "name": "Silver",
-   "net": 18291,
-   "chg": -1073,
-   "pctOI": 14.9,
+   "net": 15839,
+   "chg": -2452,
+   "pctOI": 13.6,
    "pct": 3,
    "flag": "",
    "note": "least long in 3 yrs",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "HG",
    "name": "Copper",
-   "net": 17777,
-   "chg": -11127,
-   "pctOI": 5.6,
-   "pct": 17,
+   "net": 9607,
+   "chg": -8170,
+   "pctOI": 3.3,
+   "pct": 13,
    "flag": "",
    "note": "",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "CL",
    "name": "Crude oil (WTI)",
-   "net": 63136,
-   "chg": -10846,
-   "pctOI": 3.4,
-   "pct": 7,
+   "net": 52435,
+   "chg": -10701,
+   "pctOI": 2.9,
+   "pct": 3,
    "flag": "",
    "note": "least long in 3 yrs",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "NG",
    "name": "Natural gas",
-   "net": -262984,
-   "chg": 7014,
-   "pctOI": -16.1,
+   "net": -257475,
+   "chg": 5509,
+   "pctOI": -16.4,
    "pct": 1,
    "flag": "crowded short",
    "note": "",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "DX",
    "name": "US dollar index",
-   "net": 13345,
-   "chg": -468,
-   "pctOI": 23.9,
-   "pct": 69,
+   "net": 13151,
+   "chg": -194,
+   "pctOI": 24.4,
+   "pct": 72,
    "flag": "",
    "note": "",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "6E",
    "name": "Euro",
-   "net": -142710,
-   "chg": -6314,
-   "pctOI": -16.5,
-   "pct": 2,
+   "net": -122904,
+   "chg": 19806,
+   "pctOI": -13.3,
+   "pct": 4,
    "flag": "crowded short",
    "note": "",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "6J",
    "name": "Japanese yen",
-   "net": 116317,
-   "chg": -6796,
-   "pctOI": 29.8,
+   "net": 139718,
+   "chg": 23401,
+   "pctOI": 29.3,
    "pct": 85,
    "flag": "",
    "note": "",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "ZC",
    "name": "Corn",
-   "net": 79790,
-   "chg": -29285,
-   "pctOI": 4.1,
-   "pct": 58,
+   "net": 5291,
+   "chg": -74499,
+   "pctOI": 0.3,
+   "pct": 49,
    "flag": "",
    "note": "",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "ZS",
    "name": "Soybeans",
-   "net": 145816,
-   "chg": -734,
-   "pctOI": 14.6,
-   "pct": 71,
+   "net": 155702,
+   "chg": 9886,
+   "pctOI": 15.4,
+   "pct": 73,
    "flag": "",
    "note": "",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   },
   {
    "sym": "ZW",
    "name": "Wheat",
-   "net": -59540,
-   "chg": 500,
-   "pctOI": -10.7,
-   "pct": 51,
+   "net": -64619,
+   "chg": -5079,
+   "pctOI": -13.4,
+   "pct": 39,
    "flag": "",
    "note": "",
-   "asOf": "2026-11-17"
+   "asOf": "2026-11-24"
   }
  ],
  "crowded": [
+  "ZB crowded long",
   "NG crowded short",
   "6E crowded short"
  ],
