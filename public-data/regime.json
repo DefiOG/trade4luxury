@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "key": "late",
  "label": "Late cycle / overheating",
  "favors": "CL, NG, GC, ags; short ZN",
@@ -14,26 +14,26 @@
   {
    "group": "growth",
    "name": "Jobless claims",
-   "value": "196k (4-wk avg)",
+   "value": "194k (4-wk avg)",
    "signal": 0,
    "text": "About the same as the last 6 months",
-   "asOf": "2026-11-21"
+   "asOf": "2026-11-28"
   },
   {
    "group": "growth",
    "name": "Unemployment rate",
-   "value": "4.1%",
-   "signal": 0,
+   "value": "4%",
+   "signal": 1,
    "text": "Not rising meaningfully",
-   "asOf": "2026-10-01"
+   "asOf": "2026-11-01"
   },
   {
    "group": "growth",
    "name": "Payrolls",
-   "value": "+137k/mo (3-mo avg)",
-   "signal": 0,
-   "text": "Moderate hiring",
-   "asOf": "2026-10-01"
+   "value": "+47k/mo (3-mo avg)",
+   "signal": -1,
+   "text": "Hiring has stalled",
+   "asOf": "2026-11-01"
   },
   {
    "group": "growth",
@@ -62,10 +62,10 @@
   {
    "group": "growth",
    "name": "Yield curve (10y − 2y)",
-   "value": "+0.21 pts",
+   "value": "+0.22 pts",
    "signal": 0,
    "text": "Positive and steady",
-   "asOf": "2026-12-02"
+   "asOf": "2026-12-03"
   },
   {
    "group": "inflation",
@@ -86,18 +86,18 @@
   {
    "group": "inflation",
    "name": "5-yr inflation expectations",
-   "value": "2.19%",
+   "value": "2.15%",
    "signal": 0,
    "text": "Anchored",
-   "asOf": "2026-12-02"
+   "asOf": "2026-12-03"
   },
   {
    "group": "stress",
    "name": "Junk-bond spreads",
-   "value": "3.51 pts (+0.08 in a month)",
+   "value": "3.48 pts (+0.16 in a month)",
    "signal": 0,
    "text": "Calm credit markets",
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-03"
   },
   {
    "group": "stress",
@@ -113,7 +113,7 @@
    "value": "3.89%",
    "signal": 0,
    "text": "Effective rate",
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   {
    "group": "supporting",
@@ -126,10 +126,10 @@
   {
    "group": "supporting",
    "name": "Average weekly hours",
-   "value": "34.4 hrs (+0.1 in 3 months)",
+   "value": "34.4 hrs (+0.0 in 3 months)",
    "signal": 0,
    "text": "Steady",
-   "asOf": "2026-10-01"
+   "asOf": "2026-11-01"
   },
   {
    "group": "supporting",
@@ -142,10 +142,10 @@
   {
    "group": "supporting",
    "name": "Payroll revisions",
-   "value": "+84k to Aug-Sep",
-   "signal": 1,
-   "text": "Original vs. revised: the Aug-Sep job gains were first reported at 162k and now stand at 246k. Upward revisions mean it was stronger than first reported.",
-   "asOf": "2026-10-01"
+   "value": "-78k to Sep-Oct",
+   "signal": -1,
+   "text": "Original vs. revised: the Sep-Oct job gains were first reported at 225k and now stand at 147k. Big downward revisions mean the labor market was weaker than it looked.",
+   "asOf": "2026-11-01"
   }
  ],
  "method": "Supporting indicators (inventories-to-sales, weekly hours, real consumer spending, payroll revisions) are shown for context and are not part of the scores yet. Each indicator scores +1 / 0 / −1 (stress 0 to +1). Growth, inflation and stress are the averages. Growth ≤ −0.25 = slowdown; inflation ≥ +0.34 = late cycle; growth ≥ +0.25 = mid-cycle; in between, early recovery if claims are falling and the curve is steepening. Data: FRED, St. Louis Fed. Swing filters (Baumohl): sentiment vs. real retail sales (UMich, FRED), Fed Beige Book keyword counts vs. two reports earlier, freight (Cass shipments, ATA truck tonnage, BDRY dry-bulk ETF) and yield-curve steepening after inversion. Each active filter makes setups on its side easier (minimum score −1) and the other side harder (+1), from a base of 6.",
@@ -169,15 +169,15 @@
    "key": "freight",
    "name": "Freight and shipping",
    "state": "off",
-   "text": "Cass shipments +5.9% y/y; truck tonnage -0.6% over 3 months; dry-bulk shipping (BDRY) -8% over 45 trading days. No sustained break.",
+   "text": "Cass shipments +5.9% y/y; truck tonnage -0.6% over 3 months; dry-bulk shipping (BDRY) -2% over 45 trading days. No sustained break.",
    "asOf": "2026-10-01"
   },
   {
    "key": "curve",
    "name": "Yield curve",
    "state": "off",
-   "text": "10y − 2y = +0.21; over 3 months the 2-year moved +0.50 and the 10-year +0.33. Not recently inverted.",
-   "asOf": "2026-12-02"
+   "text": "10y − 2y = +0.22; over 3 months the 2-year moved +0.52 and the 10-year +0.32. Not recently inverted.",
+   "asOf": "2026-12-03"
   }
  ],
  "tilts": [
