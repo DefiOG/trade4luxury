@@ -2,6 +2,9 @@
    Each entry: date (YYYY-MM-DD), area, what changed, why. Plain text only.
    Keep it general: say what changed for the reader, never the exact rules or parameters. */
 window.TFL_UPDATES = [
+  { date: "2026-12-06", area: "Options", title: "Options that teach, and pickier contracts",
+    what: "Every call or put idea now has a plain-English \"How this trade works\" breakdown: what you're buying, the cost per contract, the break-even, what a $1 move and a normal day are worth, the daily time decay, whether the option is cheap or expensive, how easy it is to trade, and the exit plan in option prices. The Options desk also has a short refresher on the basics. From tomorrow, bought contracts also need more open interest and can't be expensive compared with how much the stock has actually been moving.",
+    why: "Options buyers lose most often by paying too much for a contract (especially before news) or by getting stuck in one that barely trades. The breakdown makes each trade easy to understand before taking it." },
   { date: "2026-10-31", area: "Futures", title: "Futures winners get more room",
     what: "Futures swing trades can now be held for up to four weeks instead of two, and when the chart has clear room the morning brief can aim further than the first level. Stock and ETF exits are unchanged.",
     why: "A test over 26 years of price history showed that letting trend trades run longer did better in both halves of the period, and the desk's own winners have kept going after reaching their targets." },

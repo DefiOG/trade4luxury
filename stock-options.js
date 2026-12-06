@@ -12,6 +12,9 @@ function timing(basis){
 }
 const WEEKLY_OK=["SPY","QQQ","IWM","DIA"];
 const V2_FROM="2026-10-30";
+const V3_FROM="2026-12-07";
+// The stock's recent movement as a yearly volatility figure, from its 14-day ATR (ATR ~ 1.25 standard deviations).
+const recentVol=c=>finite(c.atr)&&finite(c.underlyingPrice)&&c.underlyingPrice>0?c.atr/c.underlyingPrice/1.25*Math.sqrt(252):null;
 function spreadCheck(it,now){
   const s=it&&it.creditSpread,why=[];
   if(!s||typeof s!=="object")return {ok:false,why:["No spread published"],credit:null,width:null,maxLoss:null};
@@ -109,6 +112,12 @@ function check(it,now=Date.now()){
       if(!(finite(c.openInterest)&&c.openInterest>=100))why.push("needs 100+ open interest");
       if(!(finite(c.theta)&&finite(c.atr)&&c.atr>0))why.push("theta and the stock's average daily move (atr) are required");
       else if(!(Math.abs(c.delta||0)*c.atr>=3*Math.abs(c.theta)))why.push("a normal day's move (delta x daily range) must be at least 3x the daily time decay");
+      if(String(c.verifiedAt||"")>=V3_FROM){
+        if(!(finite(c.openInterest)&&c.openInterest>=500))why.push("needs 500+ open interest");
+        const rv=recentVol(c);
+        if(!(finite(c.iv)&&c.iv>0&&rv))why.push("implied volatility (iv) and the stock's recent movement are required");
+        else if(c.iv>1.5*rv)why.push("implied volatility "+(c.iv*100).toFixed(0)+"% is more than 1.5x the stock's recent movement ("+(rv*100).toFixed(0)+"%): the option is expensive");
+      }
       if(why.length){chainReady=false;why.forEach(w=>issues.push("Contract: "+w));if(["armed","triggered"].includes(status))status="watching"}
     }
   }
@@ -123,7 +132,26 @@ function candidate(it,checked){
     '<br>Bid '+cash(c.bid)+' / ask '+cash(c.ask)+' · volume '+esc(c.volume)+' · OI '+esc(c.openInterest)+
     '<br>IV '+esc((c.iv*100).toFixed(1))+'% · delta '+esc(c.delta.toFixed(2))+
     '<br><span class="note">Source: '+esc(c.source)+' · '+esc(c.verifiedAt)+' · '+esc(c.catalystCheck)+
-    '. Recheck the live chain before trading. Premium is quoted per share.</span></div>';
+    '. Recheck the live chain before trading. Premium is quoted per share.</span></div>'+explain(it);
+}
+function explain(it){
+  const c=it.optionCandidate||{},call=c.type==="call",ask=c.ask,d=Math.abs(c.delta||0),th=Math.abs(c.theta||0);
+  if(!finite(ask)||!finite(c.strike))return "";
+  const m=v=>"$"+Math.round(v).toLocaleString(),p=v=>"$"+v.toFixed(2),be=call?c.strike+ask:c.strike-ask;
+  const rv=recentVol(c),ivr=rv&&finite(c.iv)?c.iv/rv:null;
+  const ivWord=ivr==null?"":ivr<=0.9?"cheap next to how much the stock has been moving":ivr<=1.2?"fairly priced next to how much the stock has been moving":ivr<=1.5?"a bit pricey next to how much the stock has been moving":"expensive next to how much the stock has been moving";
+  const days=c.expiration?Math.round((Date.parse(c.expiration+"T21:00:00Z")-Date.now())/86400000):null;
+  const li=[
+    "<b>What you're buying:</b> the right to "+(call?"buy":"sell")+" 100 shares of "+esc(it.ticker)+" at "+p(c.strike)+" until "+esc(c.expiration)+(days!=null&&days>0?" (about "+days+" days)":"")+". You profit if the stock moves "+(call?"up":"down")+" enough, soon enough.",
+    "<b>Cost:</b> "+p(ask)+" per share = <b>"+m(ask*100)+" per contract</b>. That's the most one contract can lose.",
+    "<b>Break-even at expiration:</b> "+esc(it.ticker)+" "+(call?"above":"below")+" "+p(be)+". Before then the option can be worth more or less than that suggests.",
+    d?"<b>Delta "+d.toFixed(2)+":</b> each $1 the stock moves your way adds about "+m(d*100)+" per contract (and takes it away if it moves against you).":"",
+    th?"<b>Theta:</b> time decay costs about "+m(th*100)+" per contract per day if the stock goes nowhere."+(finite(c.atr)&&d?" A normal day's move ("+p(c.atr)+") is worth about "+m(d*c.atr*100)+", so the move matters more than the clock.":""):"",
+    finite(c.iv)?"<b>Implied volatility "+(c.iv*100).toFixed(0)+"%:</b> "+(ivWord?"this option is "+ivWord+(rv?" (about "+(rv*100).toFixed(0)+"% a year)":"")+". ":"")+"If IV drops after news, the option loses value even if the stock doesn't move.":"",
+    "<b>Liquidity:</b> "+esc(c.volume)+" contracts traded and "+esc(c.openInterest)+" open. Bid "+p(c.bid)+" / ask "+p(c.ask)+": use a limit order near the middle, never a market order.",
+    "<b>Plan:</b> sell half at about "+p(ask*1.5)+" (+50%) and move the rest's stop to "+p(ask)+"; otherwise cut at about "+p(ask*0.6)+" (−40%), or if "+esc(it.ticker)+" closes "+(call?"below":"above")+" "+cash(it.invalidation)+". Close everything with 21 days left or after 15 trading days.",
+  ].filter(Boolean);
+  return '<details class="small"><summary><b>How this trade works</b> (plain English)</summary><ul style="margin:6px 0 0;padding-left:18px">'+li.map(x=>"<li>"+x+"</li>").join("")+'</ul></details>';
 }
 function spreadBlock(it,v){
   const s=it.creditSpread;if(it.lane!=="credit")return "";
@@ -164,7 +192,7 @@ function render(el,desk,now=Date.now()){
   const status="watching → armed → triggered → invalidated / expired";
   el.innerHTML='<div class="panel"><div class="panel-h"><div><div class="eyebrow">Trade for Luxury</div><h2>Stock / Options Desk</h2></div><span class="chip">Chart first · contract second</span></div>'+
     '<p class="muted">Weekly structure. Daily setup. Intraday entry confirmation. Stock-price levels determine the trigger and invalidation; the current option chain determines the contract.</p>'+
-    '<p class="small">'+esc(status)+'</p></div>'+
+    '<p class="small">'+esc(status)+'</p></div>'+PRIMER+
     '<div class="stats">'+["watching","armed","triggered","invalidated"].map(k=>'<div class="stat"><div class="eyebrow">'+esc(k)+'</div><b>'+counts[k]+'</b></div>').join("")+'</div>'+
     (!ideas.length?'<div class="panel"><h3>Waiting for the first sourced scan</h3><p class="muted">No stock or option calls have been published here yet. Live triggers begin after the market-data connection is ready.</p><p class="small">Each setup will show support, reclaim or breakout trigger, targets, invalidation, timeframe reads and an options verification status.</p></div>':
     '<div class="panel"><div class="eyebrow">'+esc(latest.date)+' · '+esc(latest.createdAt||"")+'</div><h3>'+esc(latest.headline||"Latest stock watchlist")+'</h3><p class="muted">'+esc(latest.summary||"")+'</p>'+
@@ -175,5 +203,15 @@ function render(el,desk,now=Date.now()){
   const filter=el.querySelector("#so-filter");
   if(filter)filter.addEventListener("change",()=>{el.querySelector("#so-tickets").innerHTML=ideas.filter(it=>filter.value==="all"||it.bias===filter.value).map(it=>ticket(it,Date.now())).join("")});
 }
+const PRIMER='<details class="panel"><summary><b>Options refresher</b> <span class="note">the basics, in plain English</span></summary><div class="small" style="max-width:80ch">'+
+  '<p><b>Calls and puts.</b> A call is the right to buy 100 shares at the strike price before expiration; it gains when the stock rises. A put is the right to sell; it gains when the stock falls. Prices are quoted per share, so a $2.50 option costs $250. When you buy, the most you can lose is what you paid.</p>'+
+  '<p><b>Strike and expiration.</b> Strikes near the current price react most to the stock. More time costs more but decays more slowly; the last few weeks before expiration is when time decay speeds up, so the desk buys well ahead and gets out early.</p>'+
+  '<p><b>The Greeks.</b> <i>Delta</i>: how much the option moves per $1 in the stock (0.50 = about $50 per contract). <i>Theta</i>: what one day of time costs if the stock goes nowhere. <i>Vega</i>: sensitivity to implied volatility.</p>'+
+  '<p><b>Implied volatility (IV).</b> How big a move the market is already pricing in. High IV means the option is expensive; after earnings or big news IV usually drops and takes the option\'s price with it ("IV crush"). Buyers want IV that is normal or low for the stock; sellers of spreads want it higher.</p>'+
+  '<p><b>Liquidity.</b> Look for plenty of contracts traded today, plenty of open interest, and a tight bid/ask gap. A thin contract is easy to get into and hard to get out of at a fair price.</p>'+
+  '<p><b>Placing the order.</b> Use limit orders near the middle of the bid and ask, never market orders. Long options are normally closed by selling them, not exercised. Don\'t hold a contract into its last days.</p>'+
+  '<p><b>Credit spreads.</b> Selling one option and buying a further one as protection: you collect cash up front and keep it if the stock stays on your side of the strike. The most you can lose is the gap between strikes minus the cash collected.</p>'+
+  '<p><b>How the desk picks contracts.</b> A clear stock setup comes first; then a contract with enough time, active trading, a tight market, fair implied volatility, and a normal day\'s move worth well more than a day of decay. Each card below has a plain-English breakdown of its contract.</p>'+
+  '</div></details>';
 root.StockOptionsDesk={check,spreadCheck,timing,render};
 })(typeof window!=="undefined"?window:globalThis);
