@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "key": "late",
  "label": "Late cycle / overheating",
  "favors": "CL, NG, GC, ags; short ZN",
@@ -94,10 +94,10 @@
   {
    "group": "stress",
    "name": "Junk-bond spreads",
-   "value": "3.55 pts (+0.07 in a month)",
+   "value": "3.63 pts (+0.21 in a month)",
    "signal": 0,
    "text": "Calm credit markets",
-   "asOf": "2026-12-04"
+   "asOf": "2026-12-07"
   },
   {
    "group": "stress",
@@ -113,7 +113,7 @@
    "value": "3.89%",
    "signal": 0,
    "text": "Effective rate",
-   "asOf": "2026-12-04"
+   "asOf": "2026-12-07"
   },
   {
    "group": "supporting",
@@ -169,14 +169,14 @@
    "key": "freight",
    "name": "Freight and shipping",
    "state": "off",
-   "text": "Cass shipments +5.9% y/y; truck tonnage -0.6% over 3 months; dry-bulk shipping (BDRY) -2% over 45 trading days. No sustained break.",
+   "text": "Cass shipments +5.9% y/y; truck tonnage -0.6% over 3 months; dry-bulk shipping (BDRY) +4% over 45 trading days. No sustained break.",
    "asOf": "2026-10-01"
   },
   {
    "key": "curve",
    "name": "Yield curve",
    "state": "off",
-   "text": "10y − 2y = +0.22; over 3 months the 2-year moved +0.40 and the 10-year +0.22. Not recently inverted.",
+   "text": "10y − 2y = +0.22; over 3 months the 2-year moved +0.45 and the 10-year +0.24. Not recently inverted.",
    "asOf": "2026-12-07"
   }
  ],
