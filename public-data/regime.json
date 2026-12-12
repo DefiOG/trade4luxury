@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-11",
- "key": "late",
- "label": "Late cycle / overheating",
- "favors": "CL, NG, GC, ags; short ZN",
- "hurts": "NQ (rate-sensitive), RTY",
+ "asOf": "2026-12-12",
+ "key": "mid",
+ "label": "Mid-cycle expansion",
+ "favors": "NQ/ES long, CL firm, dips bought",
+ "hurts": "Bonds (ZN/ZB)",
  "scores": {
   "growth": 0.43,
-  "inflation": 0.67,
+  "inflation": 0.33,
   "stress": 0
  },
  "flags": [],
@@ -62,10 +62,10 @@
   {
    "group": "growth",
    "name": "Yield curve (10y − 2y)",
-   "value": "+0.15 pts",
+   "value": "+0.14 pts",
    "signal": 0,
    "text": "Positive and steady",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-11"
   },
   {
    "group": "inflation",
@@ -86,18 +86,18 @@
   {
    "group": "inflation",
    "name": "5-yr inflation expectations",
-   "value": "2.14%",
-   "signal": 0,
-   "text": "Anchored",
-   "asOf": "2026-12-10"
+   "value": "2.09%",
+   "signal": -1,
+   "text": "Markets expect inflation to fade",
+   "asOf": "2026-12-11"
   },
   {
    "group": "stress",
    "name": "Junk-bond spreads",
-   "value": "3.65 pts (+0.35 in a month)",
+   "value": "3.76 pts (+0.46 in a month)",
    "signal": 0,
    "text": "Calm credit markets",
-   "asOf": "2026-12-09"
+   "asOf": "2026-12-10"
   },
   {
    "group": "stress",
@@ -110,10 +110,10 @@
   {
    "group": "policy",
    "name": "Fed funds rate",
-   "value": "3.89%",
+   "value": "4.14%",
    "signal": 0,
    "text": "Effective rate",
-   "asOf": "2026-12-09"
+   "asOf": "2026-12-10"
   },
   {
    "group": "supporting",
@@ -169,15 +169,15 @@
    "key": "freight",
    "name": "Freight and shipping",
    "state": "off",
-   "text": "Cass shipments +5.9% y/y; truck tonnage -0.6% over 3 months; dry-bulk shipping (BDRY) -7% over 45 trading days. No sustained break.",
+   "text": "Cass shipments +5.9% y/y; truck tonnage -0.6% over 3 months; dry-bulk shipping (BDRY) -6% over 45 trading days. No sustained break.",
    "asOf": "2026-10-01"
   },
   {
    "key": "curve",
    "name": "Yield curve",
    "state": "off",
-   "text": "10y − 2y = +0.15; over 3 months the 2-year moved +0.39 and the 10-year +0.12. Not recently inverted.",
-   "asOf": "2026-12-10"
+   "text": "10y − 2y = +0.14; over 3 months the 2-year moved +0.35 and the 10-year +0.10. Not recently inverted.",
+   "asOf": "2026-12-11"
   }
  ],
  "tilts": [
