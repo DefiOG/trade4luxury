@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-12",
- "key": "mid",
- "label": "Mid-cycle expansion",
- "favors": "NQ/ES long, CL firm, dips bought",
- "hurts": "Bonds (ZN/ZB)",
+ "asOf": "2026-12-22",
+ "key": "late",
+ "label": "Late cycle / overheating",
+ "favors": "CL, NG, GC, ags; short ZN",
+ "hurts": "NQ (rate-sensitive), RTY",
  "scores": {
-  "growth": 0.43,
-  "inflation": 0.33,
+  "growth": 0.29,
+  "inflation": 0.67,
   "stress": 0
  },
  "flags": [],
@@ -14,10 +14,10 @@
   {
    "group": "growth",
    "name": "Jobless claims",
-   "value": "192k (4-wk avg)",
+   "value": "187k (4-wk avg)",
    "signal": 1,
    "text": "Falling versus the last 6 months",
-   "asOf": "2026-12-05"
+   "asOf": "2026-12-12"
   },
   {
    "group": "growth",
@@ -38,34 +38,34 @@
   {
    "group": "growth",
    "name": "Industrial production",
-   "value": "+1.7% y/y",
+   "value": "+1.8% y/y",
    "signal": 1,
    "text": "Factories expanding",
-   "asOf": "2026-10-01"
+   "asOf": "2026-11-01"
   },
   {
    "group": "growth",
    "name": "Real retail sales",
-   "value": "+2.6% y/y after inflation",
+   "value": "+2.4% y/y after inflation",
    "signal": 1,
    "text": "Consumers spending more",
-   "asOf": "2026-10-01"
+   "asOf": "2026-11-01"
   },
   {
    "group": "growth",
    "name": "Building permits",
-   "value": "-8.5% y/y",
-   "signal": 0,
-   "text": "Housing pipeline steady",
-   "asOf": "2026-10-01"
+   "value": "-15.8% y/y",
+   "signal": -1,
+   "text": "Housing pipeline shrinking (leading indicator)",
+   "asOf": "2026-11-01"
   },
   {
    "group": "growth",
    "name": "Yield curve (10y − 2y)",
-   "value": "+0.14 pts",
+   "value": "+0.16 pts",
    "signal": 0,
    "text": "Positive and steady",
-   "asOf": "2026-12-11"
+   "asOf": "2026-12-21"
   },
   {
    "group": "inflation",
@@ -86,26 +86,26 @@
   {
    "group": "inflation",
    "name": "5-yr inflation expectations",
-   "value": "2.09%",
-   "signal": -1,
-   "text": "Markets expect inflation to fade",
-   "asOf": "2026-12-11"
+   "value": "2.13%",
+   "signal": 0,
+   "text": "Anchored",
+   "asOf": "2026-12-21"
   },
   {
    "group": "stress",
    "name": "Junk-bond spreads",
-   "value": "3.76 pts (+0.46 in a month)",
+   "value": "3.57 pts (-0.19 in a month)",
    "signal": 0,
    "text": "Calm credit markets",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-21"
   },
   {
    "group": "stress",
    "name": "Financial conditions (Chicago Fed)",
-   "value": "-0.42",
+   "value": "-0.43",
    "signal": 0,
    "text": "Looser than average",
-   "asOf": "2026-12-04"
+   "asOf": "2026-12-11"
   },
   {
    "group": "policy",
@@ -113,15 +113,15 @@
    "value": "4.14%",
    "signal": 0,
    "text": "Effective rate",
-   "asOf": "2026-12-10"
+   "asOf": "2026-12-18"
   },
   {
    "group": "supporting",
    "name": "Inventories-to-sales ratio",
-   "value": "1.33 (-0.02 in 3 months)",
-   "signal": 0,
-   "text": "Stable",
-   "asOf": "2026-09-01"
+   "value": "1.33 (-0.03 in 3 months)",
+   "signal": 1,
+   "text": "Inventories lean relative to sales: restocking supports output",
+   "asOf": "2026-10-01"
   },
   {
    "group": "supporting",
@@ -154,8 +154,8 @@
    "key": "sentiment",
    "name": "Sentiment vs. spending",
    "state": "off",
-   "text": "Sentiment 51.7 → 48 over 2 months; real retail sales +1.1% over 3 months. No divergence.",
-   "asOf": "2026-10-01"
+   "text": "Sentiment 48.1 → 51.5 over 2 months; real retail sales +0.2% over 3 months. No divergence.",
+   "asOf": "2026-11-01"
   },
   {
    "key": "beige",
@@ -169,15 +169,15 @@
    "key": "freight",
    "name": "Freight and shipping",
    "state": "off",
-   "text": "Cass shipments +5.9% y/y; truck tonnage -0.6% over 3 months; dry-bulk shipping (BDRY) -6% over 45 trading days. No sustained break.",
-   "asOf": "2026-10-01"
+   "text": "Cass shipments +6.9% y/y; truck tonnage -0.6% over 3 months; dry-bulk shipping (BDRY) +15% over 45 trading days. No sustained break.",
+   "asOf": "2026-11-01"
   },
   {
    "key": "curve",
    "name": "Yield curve",
    "state": "off",
-   "text": "10y − 2y = +0.14; over 3 months the 2-year moved +0.35 and the 10-year +0.10. Not recently inverted.",
-   "asOf": "2026-12-11"
+   "text": "10y − 2y = +0.16; over 3 months the 2-year moved +0.14 and the 10-year +0.04. Not recently inverted.",
+   "asOf": "2026-12-21"
   }
  ],
  "tilts": [
