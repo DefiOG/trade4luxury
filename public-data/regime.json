@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22",
+ "asOf": "2026-12-23",
  "key": "late",
  "label": "Late cycle / overheating",
  "favors": "CL, NG, GC, ags; short ZN",
@@ -54,7 +54,7 @@
   {
    "group": "growth",
    "name": "Building permits",
-   "value": "-15.8% y/y",
+   "value": "-14.1% y/y",
    "signal": -1,
    "text": "Housing pipeline shrinking (leading indicator)",
    "asOf": "2026-11-01"
@@ -62,10 +62,10 @@
   {
    "group": "growth",
    "name": "Yield curve (10y − 2y)",
-   "value": "+0.16 pts",
+   "value": "+0.17 pts",
    "signal": 0,
    "text": "Positive and steady",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   {
    "group": "inflation",
@@ -78,34 +78,34 @@
   {
    "group": "inflation",
    "name": "Core PCE (Fed's gauge)",
-   "value": "3.6% (3-mo annualized), 3.3% y/y",
+   "value": "3.7% (3-mo annualized), 3.4% y/y",
    "signal": 1,
    "text": "Well above the Fed's 2% target",
-   "asOf": "2026-10-01"
+   "asOf": "2026-11-01"
   },
   {
    "group": "inflation",
    "name": "5-yr inflation expectations",
-   "value": "2.13%",
+   "value": "2.16%",
    "signal": 0,
    "text": "Anchored",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   {
    "group": "stress",
    "name": "Junk-bond spreads",
-   "value": "3.57 pts (-0.19 in a month)",
+   "value": "3.58 pts (-0.05 in a month)",
    "signal": 0,
    "text": "Calm credit markets",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   {
    "group": "stress",
    "name": "Financial conditions (Chicago Fed)",
-   "value": "-0.43",
+   "value": "-0.44",
    "signal": 0,
    "text": "Looser than average",
-   "asOf": "2026-12-11"
+   "asOf": "2026-12-18"
   },
   {
    "group": "policy",
@@ -113,7 +113,7 @@
    "value": "4.14%",
    "signal": 0,
    "text": "Effective rate",
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-21"
   },
   {
    "group": "supporting",
@@ -134,10 +134,10 @@
   {
    "group": "supporting",
    "name": "Real consumer spending",
-   "value": "+2.9% (3-mo annualized, inflation-adjusted)",
-   "signal": 1,
-   "text": "Consumers spending more in real terms",
-   "asOf": "2026-10-01"
+   "value": "+1.4% (3-mo annualized, inflation-adjusted)",
+   "signal": 0,
+   "text": "Real spending growing slowly",
+   "asOf": "2026-11-01"
   },
   {
    "group": "supporting",
@@ -169,15 +169,15 @@
    "key": "freight",
    "name": "Freight and shipping",
    "state": "off",
-   "text": "Cass shipments +6.9% y/y; truck tonnage -0.6% over 3 months; dry-bulk shipping (BDRY) +15% over 45 trading days. No sustained break.",
+   "text": "Cass shipments +6.9% y/y; truck tonnage -0.6% over 3 months; dry-bulk shipping (BDRY) +16% over 45 trading days. No sustained break.",
    "asOf": "2026-11-01"
   },
   {
    "key": "curve",
    "name": "Yield curve",
    "state": "off",
-   "text": "10y − 2y = +0.16; over 3 months the 2-year moved +0.14 and the 10-year +0.04. Not recently inverted.",
-   "asOf": "2026-12-21"
+   "text": "10y − 2y = +0.17; over 3 months the 2-year moved +0.10 and the 10-year +0.01. Not recently inverted.",
+   "asOf": "2026-12-22"
   }
  ],
  "tilts": [
