@@ -1,195 +1,197 @@
 {
- "asOf": "2026-12-16",
+ "asOf": "2026-12-21",
  "rows": [
   {
    "sym": "ES",
    "name": "S&P 500",
-   "net": -46234,
-   "chg": -8649,
-   "pctOI": -1.7,
-   "pct": 77,
+   "net": -112151,
+   "chg": -65917,
+   "pctOI": -6,
+   "pct": 38,
    "flag": "",
    "note": "",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "NQ",
    "name": "Nasdaq-100",
-   "net": 22343,
-   "chg": 4912,
-   "pctOI": 6.8,
-   "pct": 48,
-   "flag": "",
+   "net": 41209,
+   "chg": 18866,
+   "pctOI": 15.9,
+   "pct": 93,
+   "flag": "crowded long",
    "note": "",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "RTY",
    "name": "Russell 2000",
-   "net": -17046,
-   "chg": 8305,
-   "pctOI": -3.1,
-   "pct": 64,
+   "net": -51252,
+   "chg": -34206,
+   "pctOI": -13.1,
+   "pct": 19,
    "flag": "",
    "note": "",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "ZT",
    "name": "2-yr Note",
-   "net": -1001271,
-   "chg": -50115,
-   "pctOI": -25.1,
-   "pct": 75,
+   "net": -936076,
+   "chg": 65195,
+   "pctOI": -23.5,
+   "pct": 88,
    "flag": "",
    "note": "",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "ZN",
    "name": "10-yr Note",
-   "net": -673617,
-   "chg": 25279,
-   "pctOI": -10.7,
-   "pct": 92,
+   "net": -733206,
+   "chg": -59589,
+   "pctOI": -11.6,
+   "pct": 88,
    "flag": "",
-   "note": "least short in 3 yrs",
-   "asOf": "2026-12-16"
+   "note": "",
+   "asOf": "2026-12-21"
   },
   {
    "sym": "ZB",
    "name": "30-yr Bond",
-   "net": 4525,
-   "chg": -21830,
-   "pctOI": 0.2,
-   "pct": 87,
-   "flag": "",
+   "net": 18365,
+   "chg": 13840,
+   "pctOI": 1,
+   "pct": 93,
+   "flag": "crowded long",
    "note": "",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "GC",
    "name": "Gold",
-   "net": 168557,
-   "chg": 844,
-   "pctOI": 46.1,
-   "pct": 44,
+   "net": 169813,
+   "chg": 1256,
+   "pctOI": 45.8,
+   "pct": 43,
    "flag": "",
    "note": "",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "SI",
    "name": "Silver",
-   "net": 13527,
-   "chg": -378,
-   "pctOI": 12,
-   "pct": 3,
+   "net": 11837,
+   "chg": -1690,
+   "pctOI": 10.5,
+   "pct": 2,
    "flag": "",
    "note": "least long in 3 yrs",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "HG",
    "name": "Copper",
-   "net": 13729,
-   "chg": 286,
+   "net": 13788,
+   "chg": 59,
    "pctOI": 4.6,
-   "pct": 14,
+   "pct": 15,
    "flag": "",
    "note": "",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "CL",
    "name": "Crude oil (WTI)",
-   "net": 28824,
-   "chg": -3184,
+   "net": 30039,
+   "chg": 1215,
    "pctOI": 1.6,
    "pct": 1,
    "flag": "",
    "note": "least long in 3 yrs",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "NG",
    "name": "Natural gas",
-   "net": -245678,
-   "chg": 780,
-   "pctOI": -16.3,
-   "pct": 3,
+   "net": -233186,
+   "chg": 12492,
+   "pctOI": -15.6,
+   "pct": 5,
    "flag": "crowded short",
    "note": "",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "DX",
    "name": "US dollar index",
-   "net": 17617,
-   "chg": 115,
-   "pctOI": 32.7,
-   "pct": 83,
+   "net": 18371,
+   "chg": 754,
+   "pctOI": 36.5,
+   "pct": 86,
    "flag": "",
    "note": "",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "6E",
    "name": "Euro",
-   "net": -80294,
-   "chg": -4539,
-   "pctOI": -9.5,
-   "pct": 13,
+   "net": -83079,
+   "chg": -2785,
+   "pctOI": -9.8,
+   "pct": 12,
    "flag": "",
    "note": "",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "6J",
    "name": "Japanese yen",
-   "net": 4824,
-   "chg": -9954,
-   "pctOI": 1.3,
-   "pct": 52,
+   "net": 17512,
+   "chg": 12688,
+   "pctOI": 4.7,
+   "pct": 56,
    "flag": "",
    "note": "",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "ZC",
    "name": "Corn",
-   "net": -79595,
-   "chg": -31784,
-   "pctOI": -4.3,
-   "pct": 35,
+   "net": -92867,
+   "chg": -13272,
+   "pctOI": -5,
+   "pct": 31,
    "flag": "",
    "note": "",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "ZS",
    "name": "Soybeans",
-   "net": 140302,
-   "chg": -13715,
-   "pctOI": 14,
+   "net": 142669,
+   "chg": 2367,
+   "pctOI": 14.6,
    "pct": 69,
    "flag": "",
    "note": "",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   },
   {
    "sym": "ZW",
    "name": "Wheat",
-   "net": -61210,
-   "chg": -3399,
-   "pctOI": -11.1,
-   "pct": 48,
+   "net": -54658,
+   "chg": 6552,
+   "pctOI": -9.9,
+   "pct": 55,
    "flag": "",
    "note": "",
-   "asOf": "2026-12-16"
+   "asOf": "2026-12-21"
   }
  ],
  "crowded": [
+  "NQ crowded long",
+  "ZB crowded long",
   "NG crowded short"
  ],
  "method": "Speculators' (non-commercial) net futures position as a share of open interest, ranked against the last 3 years. 90th percentile or higher = crowded long; 10th or lower = crowded short. Crowded trades unwind hard on surprises, so the scorer gives no positioning point to a trade in the crowded direction. Treasury futures are skewed by hedge-fund basis trades (structurally short), so read bond positioning loosely. Data: CFTC Commitments of Traders (positions as of Tuesday, published Friday)."

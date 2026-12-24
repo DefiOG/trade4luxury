@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23",
+ "asOf": "2026-12-24",
  "key": "late",
  "label": "Late cycle / overheating",
  "favors": "CL, NG, GC, ags; short ZN",
@@ -14,10 +14,10 @@
   {
    "group": "growth",
    "name": "Jobless claims",
-   "value": "187k (4-wk avg)",
+   "value": "185k (4-wk avg)",
    "signal": 1,
    "text": "Falling versus the last 6 months",
-   "asOf": "2026-12-12"
+   "asOf": "2026-12-19"
   },
   {
    "group": "growth",
@@ -65,7 +65,7 @@
    "value": "+0.17 pts",
    "signal": 0,
    "text": "Positive and steady",
-   "asOf": "2026-12-22"
+   "asOf": "2026-12-23"
   },
   {
    "group": "inflation",
@@ -86,10 +86,10 @@
   {
    "group": "inflation",
    "name": "5-yr inflation expectations",
-   "value": "2.16%",
+   "value": "2.18%",
    "signal": 0,
    "text": "Anchored",
-   "asOf": "2026-12-22"
+   "asOf": "2026-12-23"
   },
   {
    "group": "stress",
@@ -113,7 +113,7 @@
    "value": "4.14%",
    "signal": 0,
    "text": "Effective rate",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-22"
   },
   {
    "group": "supporting",
@@ -169,15 +169,15 @@
    "key": "freight",
    "name": "Freight and shipping",
    "state": "off",
-   "text": "Cass shipments +6.9% y/y; truck tonnage -0.6% over 3 months; dry-bulk shipping (BDRY) +16% over 45 trading days. No sustained break.",
+   "text": "Cass shipments +6.9% y/y; truck tonnage -0.6% over 3 months; dry-bulk shipping (BDRY) +15% over 45 trading days. No sustained break.",
    "asOf": "2026-11-01"
   },
   {
    "key": "curve",
    "name": "Yield curve",
    "state": "off",
-   "text": "10y − 2y = +0.17; over 3 months the 2-year moved +0.10 and the 10-year +0.01. Not recently inverted.",
-   "asOf": "2026-12-22"
+   "text": "10y − 2y = +0.17; over 3 months the 2-year moved +0.09 and the 10-year +0.06. Not recently inverted.",
+   "asOf": "2026-12-23"
   }
  ],
  "tilts": [
