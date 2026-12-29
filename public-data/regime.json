@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-28",
+ "asOf": "2026-12-29",
  "key": "late",
  "label": "Late cycle / overheating",
  "favors": "CL, NG, GC, ags; short ZN",
@@ -65,7 +65,7 @@
    "value": "+0.19 pts",
    "signal": 0,
    "text": "Positive and steady",
-   "asOf": "2026-12-24"
+   "asOf": "2026-12-28"
   },
   {
    "group": "inflation",
@@ -86,18 +86,18 @@
   {
    "group": "inflation",
    "name": "5-yr inflation expectations",
-   "value": "2.16%",
+   "value": "2.17%",
    "signal": 0,
    "text": "Anchored",
-   "asOf": "2026-12-24"
+   "asOf": "2026-12-28"
   },
   {
    "group": "stress",
    "name": "Junk-bond spreads",
-   "value": "3.53 pts (-0.24 in a month)",
+   "value": "3.52 pts (-0.25 in a month)",
    "signal": 0,
    "text": "Calm credit markets",
-   "asOf": "2026-12-24"
+   "asOf": "2026-12-28"
   },
   {
    "group": "stress",
@@ -113,7 +113,7 @@
    "value": "4.14%",
    "signal": 0,
    "text": "Effective rate",
-   "asOf": "2026-12-22"
+   "asOf": "2026-12-25"
   },
   {
    "group": "supporting",
@@ -168,16 +168,16 @@
   {
    "key": "freight",
    "name": "Freight and shipping",
-   "state": "off",
-   "text": "Cass shipments +6.9% y/y; truck tonnage -0.6% over 3 months; dry-bulk shipping (BDRY) +16% over 45 trading days. No sustained break.",
+   "state": "bullish",
+   "text": "Cass shipments +6.9% y/y; truck tonnage -0.6% over 3 months; dry-bulk shipping (BDRY) +22% over 45 trading days. Goods volumes are rising: demand firming. Favors CL and HG on pullbacks.",
    "asOf": "2026-11-01"
   },
   {
    "key": "curve",
    "name": "Yield curve",
    "state": "off",
-   "text": "10y − 2y = +0.19; over 3 months the 2-year moved +0.09 and the 10-year +0.06. Not recently inverted.",
-   "asOf": "2026-12-24"
+   "text": "10y − 2y = +0.19; over 3 months the 2-year moved +0.00 and the 10-year -0.07. Not recently inverted.",
+   "asOf": "2026-12-28"
   }
  ],
  "tilts": [
@@ -185,6 +185,11 @@
    "bucket": "bonds",
    "side": "long",
    "why": "Beige Book turning dovish"
+  },
+  {
+   "bucket": "industrials",
+   "side": "long",
+   "why": "freight volumes rising"
   }
  ],
  "hurdles": {
@@ -213,14 +218,18 @@
    ]
   },
   "industrials long": {
-   "min": 6,
+   "min": 5,
    "markets": "CL, HG, heating oil",
-   "why": []
+   "why": [
+    "easier: freight volumes rising"
+   ]
   },
   "industrials short": {
-   "min": 6,
+   "min": 7,
    "markets": "CL, HG, heating oil",
-   "why": []
+   "why": [
+    "harder: freight volumes rising"
+   ]
   }
  }
 }
